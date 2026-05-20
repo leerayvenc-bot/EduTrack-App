@@ -1,0 +1,208 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="FinalProject.AddStudent">
+    <Position X="14.25" Y="1" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AAAMAAAACCCAABBYAACgEAACAAAIABIhQAAQAQIAAAA=</HashCode>
+      <FileName>AddStudent.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FinalProject.SignIn">
+    <Position X="12" Y="1.25" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+      <Compartment Name="Nested Types" Collapsed="false" />
+    </Compartments>
+    <NestedTypes>
+      <Class Name="FinalProject.SignIn.SubjectItem">
+        <TypeIdentifier>
+          <NewMemberFileName>AddTeacherForm.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+    </NestedTypes>
+    <TypeIdentifier>
+      <HashCode>kAAAAAQMgSAAABATIACAIAASQAgMAAAAAgACIRIAQAA=</HashCode>
+      <FileName>AddTeacherForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FinalProject.CurrentUser">
+    <Position X="21.75" Y="0.75" Width="1.5" />
+    <NestedTypes>
+      <Class Name="FinalProject.CurrentUser.ComboBoxItem" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>CurrentUser.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+    </NestedTypes>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAQEIkAEAAACA4AAAAQAAAAEAQABAAAAAA=</HashCode>
+      <FileName>CurrentUser.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FinalProject.DatabaseConfig">
+    <Position X="23.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAABAAAAA=</HashCode>
+      <FileName>DatabaseConfig.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FinalProject.frmAttendance">
+    <Position X="17.75" Y="1" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>ABAAAAAAACAQQBAAACCACqAKAABAAZQCQEACAQEABQA=</HashCode>
+      <FileName>frmAttendance.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FinalProject.Gradebook">
+    <Position X="16" Y="0.75" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+      <Compartment Name="Nested Types" Collapsed="false" />
+    </Compartments>
+    <NestedTypes>
+      <Class Name="FinalProject.Gradebook.ClassSwitcherItem">
+        <TypeIdentifier>
+          <NewMemberFileName>Gradebook.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+    </NestedTypes>
+    <TypeIdentifier>
+      <HashCode>ESGCgECAkCwRBJEkA4CBgpAqAQAyIQQEISABAAQBBAA=</HashCode>
+      <FileName>Gradebook.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FinalProject.FailingStudents">
+    <Position X="18.5" Y="7.25" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AAgAAAABAGAVEBAAIACAAAACAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>FailingStudents.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FinalProject.LessonManager">
+    <Position X="19.25" Y="1" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>MAAREIAAFCCQADBoEkiABAhDBChAgAAAR6AAAQgAEEY=</HashCode>
+      <FileName>LessonManager.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FinalProject.LogIn">
+    <Position X="8" Y="1" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AFAAAAQAECAACBAAAACBAAAKACApAkCEAFBACQRAAAA=</HashCode>
+      <FileName>LogIn.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FinalProject.MainForm">
+    <Position X="9.75" Y="1" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>YsFIIwEQpGCC8ZECAQHGkJB6AgDKAEDFhAEQwYIACEY=</HashCode>
+      <FileName>MainForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FinalProject.PrincipalAttendance">
+    <Position X="12.5" Y="9.25" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AAAAAIAAACCAABMAAACAAABChIACAAAAAAgAAUAAAAI=</HashCode>
+      <FileName>PrincipalAttendance.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FinalProject.PrincipalForm">
+    <Position X="10.75" Y="9.25" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>IINAMSARoCAAeZMCAYGACIDKAACKJADERAAQwQAACAY=</HashCode>
+      <FileName>PrincipalForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FinalProject.PrincipalRecords">
+    <Position X="14.25" Y="9.25" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AEAAAAEIAaCFBJEAAACAAABiQAAiAAKBCAQCAYAAAAA=</HashCode>
+      <FileName>PrincipalRecords.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FinalProject.PrincipalTeachers">
+    <Position X="16.25" Y="10.25" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AAAAGAAAgCCAABAAAACDEAACAAAABAAAAAgAIQAAQAQ=</HashCode>
+      <FileName>PrincipalTeachers.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FinalProject.QuarterSummary">
+    <Position X="20.5" Y="7.25" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AAAAgAABgCAVEBAAIACAAAACAAAgAAAAAAAABQAAAAA=</HashCode>
+      <FileName>QuarterSummary.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FinalProject.Ranking">
+    <Position X="22.25" Y="7.25" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AAAAAAABACAVEBAAIACIAAAKAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Ranking.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FinalProject.Security">
+    <Position X="23.75" Y="3.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAIAAAAAAAA=</HashCode>
+      <FileName>Security.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FinalProject.StudentList">
+    <Position X="14.25" Y="5.25" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>gAAEgAAAgDAgABAkAACAgAAKAAAwAABAAAAAAQQAAAA=</HashCode>
+      <FileName>StudentList.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FinalProject.TeacherProfileForm">
+    <Position X="7.5" Y="7.5" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>MACJAAAAECEOQFCEAACQAEJCACBhgAEAR2AQCQEDBAg=</HashCode>
+      <FileName>TeacherProfileForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
